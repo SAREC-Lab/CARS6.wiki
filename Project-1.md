@@ -1,5 +1,11 @@
 # Project 1
 
+## Team Infrastructure
+
+[GITHUB LINK](https://github.com/SAREC-Lab/CARS6/tree/project1/project1)
+
+[TRELLO LINK](https://trello.com/invite/b/RqyrWWEP/1ed13915ed88eee01fbc8a5ddde9c389/assignment-4)
+
 ## Maneuvers
 (25 points: Elegant design, clean code, full functionality implemented in code, sufficient documentation)
 
