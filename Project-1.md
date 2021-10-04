@@ -28,14 +28,20 @@ R1 - The UGV moves the directed amount of feet within one foot.
 > D3- The UGV shall complete a full 8 part task plan and then stop. 
 
 **Trace Matrix 1:**
+
 R1, D1
+
 R1, D2
+
 R1, D3
 
 
 **Trace Matrix 2: **
+
 D1, plan_parser.py 
+
 D2,  Statemachine.py, forward.py, backward.py, turnL.py, turnR.py, circleL.py, circleR.py, plan.py, threepoint.py
+
 D3, stop.py
 
 ## Testing Strategy
