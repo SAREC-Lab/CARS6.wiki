@@ -1,11 +1,11 @@
 # Project 1
 
-## Maneuvers: 
+## Maneuvers
 (25 points: Elegant design, clean code, full functionality implemented in code, sufficient documentation)
 
 When defining our design for the state machine, we needed to define how these states interact. Due to our need for versatility, we could not make it a hierarchical path. With that said we decided to have a start state “Planning” in which each state returns to after completion in order to know its next command. This reduces complexity and confusion when moving on to the next state, and within our task plan specifications. From the “Planning” state the car is able to go to any of the additional 8 states and creates an open concept for the capabilities of our paths.
 
-## Task Plan Specification:  
+## Task Plan Specification 
 (25 points: DSL, parser, ability to follow the plan at runtime)
 Describe your DSL in the readme.txt associated with this branch.
 
@@ -13,7 +13,7 @@ For our Task Plan specifications we plan to use a JSON file and define the plan 
 
 We decided to use this DSL for our project because of its versatility and usability. Applying new attributes to each state is easily accomplished for more complex paths. Additionally, formatting the JSON file in this manner makes it easier to parse in the directions correctly and make sure that each attribute is correctly defined
 
-## Requirements & Traceability: 
+## Requirements & Traceability
 (10 points)
 List your requirements, design definitions, and trace matrix in the readme.txt associated with this branch.
 
@@ -52,6 +52,6 @@ After using the simulator outside of class, we needed to make sure these results
 
 When working with the physical car we were prepared to have a necessary learning curve. We had some issues getting the code to run in the car, and getting our car to run in general. Because of these technical problems we decided to run all of our tests in the simulator. We made more task plans to test the code, and made test cases for each state to make sure they were running in the correct order.
 
-After adjusting the code many times in order to pass the tests and design defintions, our car was running smoothly in the simulator. Unfortunately we were unable to run the code with our actual car and therefore were not able to see how the car really ran. We realized there are a plethora of task plan combinations that our code would need to work with and that only using 5-6 plans is a limitation to our code and design. Given the time constraint and numerous issues with the hardware, we recognize the room for improvement within our testing strategies.
+After adjusting the code many times in order to pass the tests and design definitions, our car was running smoothly in the simulator. Unfortunately we were unable to run the code with our actual car and therefore were not able to see how the car really ran. We realized there are a plethora of task plan combinations that our code would need to work with and that only using 5-6 plans is a limitation to our code and design. Given the time constraint and numerous issues with the hardware, we recognize the room for improvement within our testing strategies.
 
 
