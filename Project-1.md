@@ -9,12 +9,14 @@
 (25 points: Elegant design, clean code, full functionality implemented in code, sufficient documentation)
 
 When defining our design for the state machine, we needed to define how these states interact. Due to our need for versatility, we could not make it a hierarchical path. With that said we decided to have a start state “Planning” in which each state returns to after completion in order to know its next command. This reduces complexity and confusion when moving on to the next state, and within our task plan specifications. From the “Planning” state the car is able to go to any of the additional 8 states and creates an open concept for the capabilities of our paths.
-
+![Planning state](file:///Users/emmafredin/Desktop/Screen%20Shot%202021-10-04%20at%207.54.23%20PM.png)
 ## Task Plan Specification 
 (25 points: DSL, parser, ability to follow the plan at runtime)
 Describe your DSL in the readme.txt associated with this branch.
 
 For our Task Plan specifications we plan to use a JSON file and define the plan using a data dictionary. An example of this DSL is shown below:
+
+![Example Task Plan](file:///Users/emmafredin/Desktop/Screen%20Shot%202021-10-04%20at%207.54.17%20PM.png)
 
 We decided to use this DSL for our project because of its versatility and usability. Applying new attributes to each state is easily accomplished for more complex paths. Additionally, formatting the JSON file in this manner makes it easier to parse in the directions correctly and make sure that each attribute is correctly defined
 
