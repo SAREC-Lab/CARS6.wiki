@@ -64,7 +64,7 @@ When working with the physical car we were prepared to have a necessary learning
 After adjusting the code many times in order to pass the tests and design definitions, our car was running smoothly in the simulator. Unfortunately we were unable to run the code with our actual car and therefore were not able to see how the car really ran. We realized there are a plethora of task plan combinations that our code would need to work with and that only using 5-6 plans is a limitation to our code and design. Given the time constraint and numerous issues with the hardware, we recognize the room for improvement within our testing strategies.
 
 
-## Development and Deployment and Demo Video Links
+## Development, Deployment, and Demo Links
 (25 points: Does it work? Is it tested sufficiently/smartly? Evidenced by the demo)
 
 SIMULATION OF PLAN 1
