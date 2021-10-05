@@ -67,8 +67,8 @@ After adjusting the code many times in order to pass the tests and design defini
 ## Development, Deployment, and Demo Links
 (25 points: Does it work? Is it tested sufficiently/smartly? Evidenced by the demo)
 
-SIMULATION OF PLAN 1
 
-SIMULATION OF PLAN 2
+
+
 
 
