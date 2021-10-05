@@ -67,6 +67,10 @@ After adjusting the code many times in order to pass the tests and design defini
 ## Development, Deployment, and Demo Links
 (25 points: Does it work? Is it tested sufficiently/smartly? Evidenced by the demo)
 
+[Simulation of Plan 1](https://youtu.be/tWZHZlGVEfk)
+
+[Simulation of Plan 2](https://youtu.be/Nni5WkIDzvQ)
+
 
 
 
