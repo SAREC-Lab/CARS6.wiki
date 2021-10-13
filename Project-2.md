@@ -5,11 +5,14 @@
 (10 points)
 **Requirements and Design Definitions:**
 
-R1 -
+R1 - The turtle bot shall use LIDAR to navigate through a maze and stop at a designated goal.
 
-> D1 -
+> D1 - Shall map out maze. 
 
-> D2-
+> D2 - Shall use the map to get from one end to the goal.
+
+> D3 - Stop once it reaches the set goal. 
+
 
 **Trace Matrix 1:**
 > R1, D1
