@@ -1,5 +1,3 @@
-Turtlebot Project2
-
 ## Requirements & Traceability 
 (10 points)
 
