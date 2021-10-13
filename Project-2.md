@@ -4,6 +4,12 @@
 ## Requirements & Traceability 
 (10 points)
 
+R1 -
+> D1 -
+> D2-
+
+
+
 ## Development and Deployment 
 (25 points: Does it work? Is it tested sufficiently/smartly? Evidenced by the demo)
 
