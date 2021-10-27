@@ -31,7 +31,6 @@ R1 - The turtle bot shall use LIDAR to navigate through a maze and stop at a des
  
 
 ## Development
-(25 points: Does it work? Is it tested sufficiently/smartly? Evidenced by the demo)
 In order to develop this project, we began with setting up the turtle bot and getting it running. After linking the bot to the remote laptop we were able to create a maze for our turtle bot to map out. By creating two "L" shaped walls we knew we would be able to create a plethora of combinations for our bot to move through. Once the maps were saved we began our code to make the bot travel, on its own, to a predetermined goal. 
 
 
