@@ -8,13 +8,21 @@ We will create a library of phrases from the song for our turtlebot to react and
 
 ### Use Case
 Name: Turtle cha cha
+
 ID: UC1
+
 Description: Turtle bot completes user specified cha cha dance move
+
 Primary Actor(s): User
+
 Stakeholders & Interests: User - entertained by turtlebot
+
 Pre-Conditions: Turtlebot system is active; Turtlebot has assigned routine for cha cha command; Turtlebot can hear and process commands
+
 Post-Conditions: Success: Turtlebot Successfully completes designated cha cha move on command; Failure: Turtlebot completes the wrong move
+
 Trigger: Turtlebot receives a command to do the cha cha
+
 Main Success Scenario: 
 1. The Turtle bot is active and ready to receive command.
 2. User says voice command to cha cha
